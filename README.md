@@ -124,6 +124,13 @@ User B: [reviews, approves, sends]
 - MongoDB Atlas (database)
 - Real-time WebSocket connections
 
+**AI Integration**
+- AI API: gets the conversation, returns a suggested next message
+
+**Deployment**
+- Render (frontend & backend)
+- MongoDB Atlas (database)
+
 ---
 
 ## 🚀 Getting Started
@@ -189,18 +196,12 @@ User B: [reviews, approves, sends]
 
 ---
 
-## 🎯 Key Features Breakdown
-
-| Feature | Description |
-|---------|-------------|
-| 💬 Real-Time Chat | Instant messaging between users |
-| 🤖 AI Response | Context-aware message generation |
-| 📝 Review Modal | Approve before sending |
-| ⚡ Fast Generation | Quick AI response times |
-| 🎯 Context-Aware | Understands full conversation |
-| ✏️ Editable | Modify AI suggestions |
-| 🔄 Live Updates | Real-time message delivery |
-
+## ✨ Features
+- Sign up and log in (JWT)
+- Real-time chat between users (Socket.IO)
+- **IntelliChat button**: reads the conversation and drafts the next reply for whichever user clicks it
+- The draft appears in a modal. Edit it or send it. Nothing sends until you approve.
+- 
 ---
 
 ## 🧠 How AI Understands Context
@@ -220,7 +221,7 @@ This ensures generated responses feel natural and fit seamlessly into your conve
 
 **Backend (Server):**
 1. Push to GitHub
-2. Deploy to Vercel, Railway, or Render
+2. Deploy to Vercel
 3. Add environment variables:
    - `MONGODB_URI` (MongoDB Atlas)
    - `JWT_SECRET`
@@ -291,6 +292,6 @@ MIT — Free to use and modify.
 
 ## 🤝 Contact
 
-Built by Me from tutorial from GreatStack then added the intellichat feature and different UI. 
+Built by Ryoshi1001. Started from GreatStack's chat tutorial; I built the IntelliChat AI feature and redesigned the UI.
 
 **Kind of you for checking out IntelliChat!💬✨**
